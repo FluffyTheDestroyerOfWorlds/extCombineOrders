@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension>
+	<id>order_combiner</id>
+	<version>1.0.0</version>
+	<type>extensions</type>
+	<category>extensions</category>
+	<cartversions>
+		<item>1.4</item>
+	</cartversions>
+	<priority>10</priority>
+	<settings></settings>
+	<preview>
+		<item>preview.png</item>
+	</preview>
+	<help_file><![CDATA[README.md]]></help_file>
+	<install>
+		<trigger>install.php</trigger>
+	</install>
+	<uninstall>
+		<trigger>uninstall.php</trigger>
+	</uninstall>
+</extension> 

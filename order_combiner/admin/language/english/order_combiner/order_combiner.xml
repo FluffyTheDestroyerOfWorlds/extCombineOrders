@@ -1,0 +1,127 @@
+<?xml version="1.0"?>
+<definitions>
+	<definition>
+		<key>text_combine_orders</key>
+		<value><![CDATA[Combine Orders]]></value>
+	</definition>
+	<definition>
+		<key>text_combine_orders_title</key>
+		<value><![CDATA[Combine Orders for Simplified Shipping]]></value>
+	</definition>
+	<definition>
+		<key>text_combine_orders_description</key>
+		<value><![CDATA[Select orders to combine into a single order for simplified shipping and processing.]]></value>
+	</definition>
+	<definition>
+		<key>text_select_orders_to_combine</key>
+		<value><![CDATA[Select Orders to Combine]]></value>
+	</definition>
+	<definition>
+		<key>text_combine_into_order</key>
+		<value><![CDATA[Combine into Order #]]></value>
+	</definition>
+	<definition>
+		<key>text_create_new_combined_order</key>
+		<value><![CDATA[Create New Combined Order]]></value>
+	</definition>
+	<definition>
+		<key>text_orders_combined_success</key>
+		<value><![CDATA[Success: Orders have been combined into order #%s!]]></value>
+	</definition>
+	<definition>
+		<key>text_combine_orders_help</key>
+		<value><![CDATA[This feature allows you to combine multiple orders from the same customer with identical shipping addresses into a single order. This simplifies shipping and reduces costs.]]></value>
+	</definition>
+	<definition>
+		<key>text_combinable_orders</key>
+		<value><![CDATA[Combinable Orders]]></value>
+	</definition>
+	<definition>
+		<key>text_no_combinable_orders</key>
+		<value><![CDATA[No combinable orders found for this customer.]]></value>
+	</definition>
+	<definition>
+		<key>text_order_details</key>
+		<value><![CDATA[Order Details]]></value>
+	</definition>
+	<definition>
+		<key>text_customer_info</key>
+		<value><![CDATA[Customer Information]]></value>
+	</definition>
+	<definition>
+		<key>text_shipping_address</key>
+		<value><![CDATA[Shipping Address]]></value>
+	</definition>
+	<definition>
+		<key>text_order_total</key>
+		<value><![CDATA[Order Total]]></value>
+	</definition>
+	<definition>
+		<key>text_date_added</key>
+		<value><![CDATA[Date Added]]></value>
+	</definition>
+	<definition>
+		<key>text_order_status</key>
+		<value><![CDATA[Order Status]]></value>
+	</definition>
+	<definition>
+		<key>text_combine_button</key>
+		<value><![CDATA[Combine Selected Orders]]></value>
+	</definition>
+	<definition>
+		<key>text_cancel</key>
+		<value><![CDATA[Cancel]]></value>
+	</definition>
+	<definition>
+		<key>error_select_orders</key>
+		<value><![CDATA[Error: Please select at least 2 orders to combine.]]></value>
+	</definition>
+	<definition>
+		<key>error_combine_orders</key>
+		<value><![CDATA[Error: Failed to combine orders. Please try again.]]></value>
+	</definition>
+	<definition>
+		<key>error_order_not_found</key>
+		<value><![CDATA[Error: Order not found.]]></value>
+	</definition>
+	<definition>
+		<key>error_different_customers</key>
+		<value><![CDATA[Error: Cannot combine orders from different customers.]]></value>
+	</definition>
+	<definition>
+		<key>error_different_shipping</key>
+		<value><![CDATA[Error: Cannot combine orders with different shipping addresses.]]></value>
+	</definition>
+	<definition>
+		<key>text_combined_order_created</key>
+		<value><![CDATA[Combined order has been created successfully.]]></value>
+	</definition>
+	<definition>
+		<key>text_original_orders_canceled</key>
+		<value><![CDATA[Original orders have been marked as canceled.]]></value>
+	</definition>
+	<definition>
+		<key>text_select_all</key>
+		<value><![CDATA[Select All]]></value>
+	</definition>
+	<definition>
+		<key>text_back</key>
+		<value><![CDATA[Back]]></value>
+	</definition>
+	<definition>
+		<key>text_order</key>
+		<value><![CDATA[Order]]></value>
+	</definition>
+	<definition>
+		<key>text_wait</key>
+		<value><![CDATA[Please Wait!]]></value>
+	</definition>
+	<definition>
+		<key>text_home</key>
+		<value><![CDATA[Home]]></value>
+	</definition>
+	<definition>
+		<key>heading_title</key>
+		<value><![CDATA[Orders]]></value>
+	</definition>
+</definitions> 
